@@ -29,7 +29,6 @@ Prédire l'émotion exprimée par un visage parmi **7 classes** (colère, dégo�
 |---|---|---|
 | **Régression logistique (C = 0,000562)** | **0,381** | 0,288 |
 | k-NN (k = 7) | 0,341 | **0,318** |
-| Naive Bayes gaussien | 0,323 | 0,286 |
 | Baseline (toujours « happy ») | 0,247 | 0,057 |
 
 **À retenir :**
@@ -55,3 +54,8 @@ Aucune clé API n'est nécessaire : le dataset public est téléchargé automati
 ## Bibliothèques
 
 `torch`, `torchvision`, `scikit-learn`, `numpy`, `pandas`, `matplotlib`, `seaborn`, `kagglehub`
+
+## Pistes d'amélioration
+
+- Rééquilibrage des classes (sur-échantillonnage, pondération)
+- Augmentation de données (rotations, retournements)
