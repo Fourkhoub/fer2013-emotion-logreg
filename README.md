@@ -1,6 +1,6 @@
 # Reconnaissance d'émotions faciales : FER2013
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Fourkhoub/projet-ml-fer2013/blob/main/Projet_LogReg_BoukherroufRayane.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Fourkhoub/fer2013-emotion-logreg/blob/main/Projet_LogReg_BoukherroufRayane.ipynb)
 
 Projet de Machine Learning (B3). Classification des émotions faciales du jeu de données **FER2013** avec un pipeline classique : **prétraitement PyTorch → standardisation → PCA → régression logistique**.
 
