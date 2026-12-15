@@ -47,7 +47,7 @@ Aucune clé API n'est nécessaire : le dataset public est téléchargé automati
 
 ```
 ├── Projet_LogReg_BoukherroufRayane.ipynb   # notebook complet (parties A à E)
-├── Presentation_FER2013_Groupe4.pptx       # support de soutenance
+├── Presentation_MachineLearning_Groupe4.pptx       # support de soutenance
 └── README.md
 ```
 
